@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MoneyScanner" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#C2C6C5</item>
+    </style>
+
+    <style name="Theme.MoneyScanner" parent="Base.Theme.MoneyScanner" />
+</resources>
